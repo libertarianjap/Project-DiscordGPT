@@ -49,17 +49,7 @@ v0.01
 
 ## システム構成
 
-Discord User
-        ↓ ↑
-Discord API
-        ↓ ↑
-main.py
-        ↓ ↑
-llm_client.py
-        ↓ ↑
-LM Studio Local API
-        ↓ ↑
-Qwen3.5-9B
+![System Architecture](docs/system-architecture-v0.01.png)
 
 会話履歴の管理とログの管理を別モジュールに分離し、
 機能の追加やLLMの変更に対応しやすい構成としています。
